@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Email Crawler",
+  "description": "Crawl entire websites and extract all email addresses — 100% local, no API or login needed.",
+  "version": "2.0.0",
+  "icons": {
+    "16": "src/assets/icon16.png",
+    "48": "src/assets/icon48.png",
+    "128": "src/assets/icon128.png"
+  },
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_title": "Email Crawler"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  }
+}
